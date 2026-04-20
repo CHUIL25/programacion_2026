@@ -1,0 +1,2 @@
+QUE ES POLIMORFISMO 
+"El polimorfismo es cuando tratas a diferentes objetos  como si fueran de la misma clase general , pero al pedirles que hagan algo, cada uno responde a su manera.
